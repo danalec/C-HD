@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **Looking for the practical, faster shortest-path engine?** Follow our active successor project **[`danalec/bpath`](https://github.com/danalec/bpath)** — a zero-dependency C99 exact shortest-path and bounded multi-source solver (Apache-2.0, CI 6/6 + CodeQL clean).
+>
+> - **Repository:** **https://github.com/danalec/bpath**
+> - **Preprint (34 pp. + 12 pp. conference edition) & Artifact DOI:** **https://doi.org/10.5281/zenodo.25328477**
+> - **Release `v0.1.0`:** **https://github.com/danalec/bpath/releases/tag/v0.1.0**
+>
+> `bpath` pairs a span-independent two-level-bitmap circular Dial ring with an exact Base-16 IEEE-754 monotone Radix Heap and **34 machine-checked Lean 4 theorems** (zero `sorry`), running **1.13–2.52× faster than Boost.Graph CSR** and **1.75–2.71× faster than a 4-ary heap** across 5 real-world DIMACS/OSM/SNAP graphs (plus sublinear sparse isochrones and multi-source Voronoi) — and also includes the updated, faithful C99 audit of DMMSY (STOC 2025) in `src/duan7.c`.
+
+---
+
 # C-HD — Concise Heuristic Decomposition SSSP in high-performance C
 
 A C (MSVC, C17) implementation of the **C-HD** single-source shortest-path
